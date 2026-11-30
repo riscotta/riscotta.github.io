@@ -7,13 +7,13 @@ Branch de trabalho: portfolio-v2. Não integrar à main antes da autorização d
 Ampliar o portfólio editorial existente para apresentar Ricardo Scotta como estatístico e autor, com estudos aplicados, laboratórios, livros, artigos e contato. Priorizar descoberta orgânica e compreensão tanto por leitores técnicos quanto por decisores. Manter domínio, GitHub Pages e ferramentas gratuitas; evitar dependências desnecessárias. Preservar a voz autoral e não inventar credenciais, resultados ou serviços.
 
 ## E00 — auditoria
-**Estado: auditoria de código concluída; verificação pública e métricas pendentes.**
+**Estado em 30/11/2026: auditoria encerrada com limitações documentadas.** [Relatório e linha de base](docs/portfolio-v2/E00.md).
 - Repositório público, HTML/CSS estático, CSS compartilhado, sem framework geral; fontes Quarto específicos do livro.
-- GitHub Pages publica main conforme README; último workflow de deploy registrado concluído com sucesso em 02/10/2026 (https://github.com/riscotta/riscotta.github.io/actions/runs/37003992141). Isso não comprova disponibilidade atual do domínio.
+- GitHub Pages publica main conforme README; último workflow de deploy registrado concluído com sucesso em 02/10/2026 (https://github.com/riscotta/riscotta.github.io/actions/runs/37003992141). A disponibilidade atual foi verificada na E00.
 - CNAME: ricardoscotta.com.br. Sitemap contém nove URLs, todas correspondentes às páginas HTML existentes; robots.txt permite rastreamento e aponta para sitemap. 404 tem noindex.
-- As nove páginas têm título, meta description, viewport, idioma pt-BR e h1; não foram encontrados canonical, Open Graph, dados estruturados ou imagens HTML nas páginas auditadas. A página inicial tem navegação Livros, Sobre, Errata, formulário Brevo e link LinkedIn. Não há área de estudos nem links diretos para GitHub na home. CSS tem media query para 760px; não foi efetuado teste visual em navegador.
+- As nove páginas têm título, meta description, viewport, idioma pt-BR e h1; não foram encontrados canonical, Open Graph, dados estruturados ou imagens HTML nas páginas auditadas. A página inicial tem navegação Livros, Sobre, Errata, formulário Brevo e link LinkedIn. Não há área de estudos nem links diretos para GitHub na home. CSS tem media query para 760px. O teste visual e a matriz responsiva estão na E00.
 - STATUS_E11.md confirma evolução editorial anterior aprovada, catálogo, privacidade, double opt-in e compatibilidade de URLs. Não modificar consentimento ou formulário sem necessidade; caso analytics seja adotado, avaliar privacidade antes.
-- A tentativa de abrir domínio, www, robots, sitemap e riscotta.github.io pelo mecanismo de consulta não retornou conteúdo acessível; busca site: não retornou resultados. Não é prova de indisponibilidade ou desindexação. Verificar no navegador e Search Console, DNS/HTTPS/redirecionamentos se necessário; obter linha de base e PageSpeed antes da publicação. Corrigir esta pendência na E07/E08 e bloquear E09 até validar.
+- Verificados domínio, DNS, HTTPS, redirecionamentos, nove rotas, sitemap, robots, 404 e renderização do Brevo. A linha de base de laboratório está registrada. Retestar desempenho público, links externos, overflow a 320 px e fluxo completo do cadastro antes da publicação.
 - Não há dados de tráfego ou acesso à Search Console verificados. Não prometer posições ou crescimento.
 
 ## Escopo e preservação
@@ -23,7 +23,7 @@ Catálogo inicial: mortalidade SP 0–74, PNAD Contínua I, cães raça/F5, IOM 
 ## Roadmap e critérios de aceite
 | Etapa | Entrega e aceite | Estado |
 |---|---|---|
-| E00 | Inventário, base versionada, diagnóstico e pendências verificáveis | Código concluído; verificações externas pendentes |
+| E00 | Inventário, base versionada, diagnóstico e pendências verificáveis | Encerrada com limitações em 30/11/2026 |
 | E01 | Arquitetura, públicos, navegação e posicionamento; preservar rotas | A iniciar |
 | E02 | Protótipos desktop/mobile, identidade, imagens e componentes; aprovação do autor | A iniciar |
 | E03 | Home responsiva, sem regressão de links e cadastro | A iniciar |
@@ -46,4 +46,4 @@ Uma etapa por vez; atualizar este registro e evidências; não alterar o reposit
 - https://developers.google.com/search/docs/crawling-indexing/sitemaps/build-sitemap
 
 ## Próxima ação
-E01: consolidar arquitetura e conteúdo da nova navegação. As pendências externas E00 não impedem o planejamento, mas devem ser encerradas antes da publicação.
+E01: consolidar arquitetura e conteúdo da nova navegação. Tratar acesso à Search Console e métricas de campo na E08, com reteste de produção antes de E09.
