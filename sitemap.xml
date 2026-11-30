@@ -4,10 +4,7 @@
     <loc>https://ricardoscotta.com.br/</loc>
   </url>
   <url>
-    <loc>https://ricardoscotta.com.br/livros/</loc>
-  </url>
-  <url>
-    <loc>https://ricardoscotta.com.br/livro/</loc>
+    <loc>https://ricardoscotta.com.br/artigos/</loc>
   </url>
   <url>
     <loc>https://ricardoscotta.com.br/bayes-r-stan/</loc>
@@ -19,12 +16,42 @@
     <loc>https://ricardoscotta.com.br/bayes-r-stan/reproducibilidade/</loc>
   </url>
   <url>
-    <loc>https://ricardoscotta.com.br/sobre/</loc>
+    <loc>https://ricardoscotta.com.br/contato/</loc>
   </url>
   <url>
     <loc>https://ricardoscotta.com.br/errata/</loc>
   </url>
   <url>
+    <loc>https://ricardoscotta.com.br/laboratorio/</loc>
+  </url>
+  <url>
+    <loc>https://ricardoscotta.com.br/laboratorio/baseball-hierarquico/</loc>
+  </url>
+  <url>
+    <loc>https://ricardoscotta.com.br/livro/</loc>
+  </url>
+  <url>
+    <loc>https://ricardoscotta.com.br/livros/</loc>
+  </url>
+  <url>
     <loc>https://ricardoscotta.com.br/privacidade/</loc>
+  </url>
+  <url>
+    <loc>https://ricardoscotta.com.br/projetos/</loc>
+  </url>
+  <url>
+    <loc>https://ricardoscotta.com.br/projetos/caes-raca-f5/</loc>
+  </url>
+  <url>
+    <loc>https://ricardoscotta.com.br/projetos/iom-missing-migrants/</loc>
+  </url>
+  <url>
+    <loc>https://ricardoscotta.com.br/projetos/mortalidade-sp-0-74/</loc>
+  </url>
+  <url>
+    <loc>https://ricardoscotta.com.br/projetos/pnad-continua-estudo-i/</loc>
+  </url>
+  <url>
+    <loc>https://ricardoscotta.com.br/sobre/</loc>
   </url>
 </urlset>
