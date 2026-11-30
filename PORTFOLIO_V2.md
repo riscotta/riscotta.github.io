@@ -1,7 +1,7 @@
 # Portfólio Estatístico Digital v2.0 — projeto e auditoria E00
 
 Início: 30/11/2026. Base: main, commit fc5e8ca4564535af7945514bdaed4e78bcf0f0f5 (02/10/2026).
-Branch de trabalho: portfolio-v2. Não integrar à main antes da autorização de publicação.
+Branch de trabalho: portfolio-v2. O autor autorizou a publicação da versão 2.0 em 30/11/2026.
 
 ## Objetivo
 Ampliar o portfólio editorial existente para apresentar Ricardo Scotta como estatístico e autor, com estudos aplicados, laboratórios, livros, artigos e contato. Priorizar descoberta orgânica e compreensão tanto por leitores técnicos quanto por decisores. Manter domínio, GitHub Pages e ferramentas gratuitas; evitar dependências desnecessárias. Preservar a voz autoral e não inventar credenciais, resultados ou serviços.
@@ -9,7 +9,7 @@ Ampliar o portfólio editorial existente para apresentar Ricardo Scotta como est
 ## E00 — auditoria
 **Estado em 30/11/2026: auditoria encerrada com limitações documentadas.** [Relatório e linha de base](docs/portfolio-v2/E00.md).
 - Repositório público, HTML/CSS estático, CSS compartilhado, sem framework geral; fontes Quarto específicos do livro.
-- GitHub Pages publica main conforme README; último workflow de deploy registrado concluído com sucesso em 02/10/2026 (https://github.com/riscotta/riscotta.github.io/actions/runs/37003992141). A disponibilidade atual foi verificada na E00.
+- GitHub Pages publica main conforme README; workflow de referência da auditoria concluído com sucesso em 02/10/2026 (https://github.com/riscotta/riscotta.github.io/actions/runs/37003992141). A disponibilidade atual foi verificada na E00.
 - CNAME: ricardoscotta.com.br. Sitemap contém nove URLs, todas correspondentes às páginas HTML existentes; robots.txt permite rastreamento e aponta para sitemap. 404 tem noindex.
 - As nove páginas têm título, meta description, viewport, idioma pt-BR e h1; não foram encontrados canonical, Open Graph, dados estruturados ou imagens HTML nas páginas auditadas. A página inicial tem navegação Livros, Sobre, Errata, formulário Brevo e link LinkedIn. Não há área de estudos nem links diretos para GitHub na home. CSS tem media query para 760px. O teste visual e a matriz responsiva estão na E00.
 - STATUS_E11.md confirma evolução editorial anterior aprovada, catálogo, privacidade, double opt-in e compatibilidade de URLs. Não modificar consentimento ou formulário sem necessidade; caso analytics seja adotado, avaliar privacidade antes.
@@ -32,7 +32,7 @@ Catálogo inicial: mortalidade SP 0–74, PNAD Contínua I, cães raça/F5, IOM 
 | E06 | Livros, artigos, sobre e contato; aprovação do conjunto | [Aprovada pelo autor em 30/11/2026](docs/portfolio-v2/E06.md) |
 | E07 | SEO: títulos, descrições, canonical, sitemap, OG, dados estruturados adequados, links internos, alt, desempenho | [Concluída](docs/portfolio-v2/E07.md) |
 | E08 | Search Console e linha de base; monitoramento compatível com privacidade; registrar limitações | [Protocolo e base técnica registrados](docs/portfolio-v2/E08.md); histórico orgânico pendente |
-| E09 | Testes desktop/mobile, acessibilidade, links, deploy, domínio e autorização explícita do autor antes do merge | [Aguardando autorização de publicação](docs/portfolio-v2/E09.md) |
+| E09 | Testes desktop/mobile, acessibilidade, links, deploy, domínio e autorização explícita do autor antes do merge | [Publicada e verificada](docs/portfolio-v2/E09.md) |
 | E10 | README e procedimento de publicação/manutenção; registro final | A iniciar |
 
 ## Regras de execução
@@ -61,5 +61,7 @@ Uma etapa por vez; atualizar este registro e evidências; não alterar o reposit
 
 - **E09** — Ensaios pré-publicação documentados, 54 renderizações e 224 referências internas verificadas. Domínio atual validado. Limitações de terceiros e procedimento pós-merge no registro E09.
 
+- **Publicação v2.0** — PR #5 integrado à main em 076343a. GitHub Pages confirmou o deploy. Em produção foram validadas 18 rotas, seis recursos e quatro redirects. Detalhes das verificações no registro E09.
+
 ## Próxima ação
-Gate E09: aguardar autorização expressa do autor para integrar o PR #5 à main e publicar em ricardoscotta.com.br. Executar as verificações pós-deploy da E09 após a autorização. A E10 começa após a revisão de produção.
+Encerrar E10 com o procedimento de manutenção e conservar o acompanhamento conforme E08.
