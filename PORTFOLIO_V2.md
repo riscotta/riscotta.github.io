@@ -29,8 +29,8 @@ Catálogo inicial: mortalidade SP 0–74, PNAD Contínua I, cães raça/F5, IOM 
 | E03 | Home responsiva, sem regressão de links e cadastro | Concluída |
 | E04 | Catálogo de estudos e laboratórios, links GitHub verificados | Concluída |
 | E05 | Cinco páginas iniciais, evidência e licenciamento por estudo | Concluída |
-| E06 | Livros, artigos, sobre e contato; aprovação do conjunto | Entrega pronta. [Aguardando aprovação](docs/portfolio-v2/E06.md) |
-| E07 | SEO: títulos, descrições, canonical, sitemap, OG, dados estruturados adequados, links internos, alt, desempenho | A iniciar |
+| E06 | Livros, artigos, sobre e contato; aprovação do conjunto | [Aprovada pelo autor em 30/11/2026](docs/portfolio-v2/E06.md) |
+| E07 | SEO: títulos, descrições, canonical, sitemap, OG, dados estruturados adequados, links internos, alt, desempenho | [Concluída](docs/portfolio-v2/E07.md) |
 | E08 | Search Console e linha de base; monitoramento compatível com privacidade; registrar limitações | A iniciar |
 | E09 | Testes desktop/mobile, acessibilidade, links, deploy, domínio e autorização explícita do autor antes do merge | A iniciar |
 | E10 | README e procedimento de publicação/manutenção; registro final | A iniciar |
@@ -55,5 +55,7 @@ Uma etapa por vez; atualizar este registro e evidências; não alterar o reposit
 
 - **E06** — Área editorial, Artigos, Sobre e Contato integrados. 18 rotas, 224 referências internas, iframe e URLs legadas conferidos. Em Chromium, 54 renderizações sem overflow nem violações automáticas no conteúdo principal. Detalhes e pendências no registro E06.
 
+- **E07** — Canonicals e Open Graph nas 18 URLs, dados estruturados no Início, Sobre e Livro, card social próprio. Verificação estática e benchmark local comparativo no registro E07.
+
 ## Próxima ação
-Gate E06: obter o aceite do autor para o conjunto de páginas e funcionalidades. Com a aprovação, avançar para E07 em portfolio-v2. O gate E09 continua sendo a autorização expressa para publicar.
+Executar E08 e preparar as verificações da E09 em portfolio-v2.
