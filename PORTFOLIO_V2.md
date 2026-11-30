@@ -28,7 +28,7 @@ Catálogo inicial: mortalidade SP 0–74, PNAD Contínua I, cães raça/F5, IOM 
 | E02 | Protótipos desktop/mobile, identidade, imagens e componentes; aprovação do autor | [Aprovada pelo autor em 30/11/2026](docs/portfolio-v2/E02.md) |
 | E03 | Home responsiva, sem regressão de links e cadastro | Concluída |
 | E04 | Catálogo de estudos e laboratórios, links GitHub verificados | Concluída |
-| E05 | Cinco páginas iniciais, evidência e licenciamento por estudo | A iniciar |
+| E05 | Cinco páginas iniciais, evidência e licenciamento por estudo | Concluída |
 | E06 | Livros, artigos, sobre e contato; aprovação do conjunto | A iniciar |
 | E07 | SEO: títulos, descrições, canonical, sitemap, OG, dados estruturados adequados, links internos, alt, desempenho | A iniciar |
 | E08 | Search Console e linha de base; monitoramento compatível com privacidade; registrar limitações | A iniciar |
@@ -51,5 +51,7 @@ Uma etapa por vez; atualizar este registro e evidências; não alterar o reposit
 
 - **E04** — Catálogos de projetos e laboratório com quatro estudos e um laboratório. Sete caminhos GitHub conferidos: os cinco READMEs, catálogo de scripts e taxonomia. Nove renderizações sem overflow ou violações automáticas. Sitemap ampliado para 11 rotas.
 
+- **E05** — Cinco páginas com fontes, método, alcance do achado, restrições de reprodução e direitos. Conferidas contra os cinco READMEs, os relatórios e o inventário de proveniência de bayes-stan-r (referência f2ed57f). Gráfico F5 original a partir dos três valores publicados no relatório; fonte Dryad com CC0 registrada no inventário. Sem republicação de bases. 24 renderizações sem overflow ou violações automáticas. O sitemap reúne 16 rotas.
+
 ## Próxima ação
-Executar E05 e vincular as cinco páginas próprias aos catálogos.
+Executar E06, reunir as evidências e submeter o conjunto ao autor.

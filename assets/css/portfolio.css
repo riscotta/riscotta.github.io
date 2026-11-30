@@ -99,3 +99,12 @@ p { max-width: 67ch; }
 .form-shell iframe { display: block; width: 100%; border: 0; }
 .privacy-note { margin-top: 1rem; }
 #atualizacoes .wrap > p { margin-top: .7rem; }
+
+
+.metric-chart { margin-bottom: 1.8rem; max-width: 35rem; }
+.metric-chart figcaption { margin-bottom: .6rem; font-weight: 700; }
+.metric-chart table { border-collapse: collapse; width: 100%; text-align: left; }
+.metric-chart th, .metric-chart td { border-bottom: 1px solid var(--line); padding: .45rem .4rem; }
+.metric-chart td { font-variant-numeric: tabular-nums; }
+.metric-chart meter { width: clamp(3rem, 16vw, 8rem); accent-color: var(--teal); vertical-align: middle; }
+.metric-chart p { font-size: .875rem; color: var(--muted); }
