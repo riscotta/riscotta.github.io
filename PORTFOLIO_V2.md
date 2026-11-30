@@ -32,7 +32,7 @@ Catálogo inicial: mortalidade SP 0–74, PNAD Contínua I, cães raça/F5, IOM 
 | E06 | Livros, artigos, sobre e contato; aprovação do conjunto | [Aprovada pelo autor em 30/11/2026](docs/portfolio-v2/E06.md) |
 | E07 | SEO: títulos, descrições, canonical, sitemap, OG, dados estruturados adequados, links internos, alt, desempenho | [Concluída](docs/portfolio-v2/E07.md) |
 | E08 | Search Console e linha de base; monitoramento compatível com privacidade; registrar limitações | [Protocolo e base técnica registrados](docs/portfolio-v2/E08.md); histórico orgânico pendente |
-| E09 | Testes desktop/mobile, acessibilidade, links, deploy, domínio e autorização explícita do autor antes do merge | A iniciar |
+| E09 | Testes desktop/mobile, acessibilidade, links, deploy, domínio e autorização explícita do autor antes do merge | [Aguardando autorização de publicação](docs/portfolio-v2/E09.md) |
 | E10 | README e procedimento de publicação/manutenção; registro final | A iniciar |
 
 ## Regras de execução
@@ -59,5 +59,7 @@ Uma etapa por vez; atualizar este registro e evidências; não alterar o reposit
 
 - **E08** — Linha de base técnica consolidada, protocolo de janelas 30/60/90 e decisão de não adicionar instrumentação nesta versão. GSC exige acesso ou exportação, PSI voltou a retornar HTTP 429.
 
+- **E09** — Ensaios pré-publicação documentados, 54 renderizações e 224 referências internas verificadas. Domínio atual validado. Limitações de terceiros e procedimento pós-merge no registro E09.
+
 ## Próxima ação
-Concluir a revisão pré-publicação da E09 e pedir autorização expressa antes de integrar o PR #5 à main.
+Gate E09: aguardar autorização expressa do autor para integrar o PR #5 à main e publicar em ricardoscotta.com.br. Executar as verificações pós-deploy da E09 após a autorização. A E10 começa após a revisão de produção.
