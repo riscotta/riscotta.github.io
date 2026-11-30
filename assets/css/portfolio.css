@@ -72,7 +72,6 @@ p { max-width: 67ch; }
 .list { border-top: 1px solid var(--line); }
 .entry { display: grid; grid-template-columns: minmax(9rem, .7fr) 2fr; gap: .4rem 1.8rem; padding: 1.55rem 0; border-bottom: 1px solid var(--line); }
 .entry h2, .study h2 { font-size: clamp(1.65rem, 3vw, 2.45rem); }
-.entry h2 a.source { text-decoration: underline; text-decoration-color: #b5c6d3; }
 .catalog { padding-bottom: 3rem; }
 .study { padding-bottom: 3.5rem; }
 .study .page-head { max-width: 56rem; }
@@ -108,3 +107,10 @@ p { max-width: 67ch; }
 .metric-chart td { font-variant-numeric: tabular-nums; }
 .metric-chart meter { width: clamp(3rem, 16vw, 8rem); accent-color: var(--teal); vertical-align: middle; }
 .metric-chart p { font-size: .875rem; color: var(--muted); }
+
+
+.list .entry h2 a { text-decoration: underline; text-decoration-color: var(--line); }
+.list .entry h2 a:hover, .list .entry h2 a:focus-visible { text-decoration-color: currentColor; }
+.publication-meta { margin-top: .35rem; color: var(--muted); font-size: .9rem; }
+.editorial-follow { margin-top: 2rem; border-left: .25rem solid var(--teal); padding: 1rem 1.15rem; background: #eaf4ef; }
+.editorial-follow h2 { font-size: clamp(1.65rem, 3vw, 2.45rem); margin-bottom: .6rem; }

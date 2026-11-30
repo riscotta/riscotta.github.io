@@ -160,3 +160,29 @@ h3 { font-size: 1.65rem; margin: 0 0 1rem; }
   .author-card { max-width: 320px; }
   .form-shell { margin-left: -0.5rem; margin-right: -0.5rem; }
 }
+
+
+.editorial-page {
+  --bg: #f8f9f6;
+  --text: #12253b;
+  --muted: #43556a;
+  --line: #c8d3da;
+  --accent: #194f91;
+  --accent-dark: #112c46;
+}
+.editorial-page .site-header { position: static; background: var(--bg); }
+.editorial-page .brand { font: bold 1.3rem Georgia, "Times New Roman", serif; }
+.editorial-page nav a { color: var(--text); }
+.editorial-page nav a:hover, .editorial-page nav a[aria-current="page"] { color: var(--accent); text-decoration: underline; }
+.editorial-page :is(h1, h2, h3) {
+  font-family: Georgia, "Times New Roman", serif;
+  font-weight: 400;
+  overflow-wrap: anywhere;
+  text-wrap: balance;
+}
+.editorial-page .site-footer { background: #eaf0f3; }
+.editorial-page .technical-nav { margin-block: 0 1.7rem; font-size: .95rem; }
+.editorial-page a:focus-visible { outline: .18rem solid #a24017; outline-offset: .23rem; }
+.editorial-page .skip { position: absolute; z-index: 11; top: .6rem; left: 1rem; transform: translateY(-200%); background: var(--surface); padding: .55rem 1rem; }
+.editorial-page .skip:focus { transform: none; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
