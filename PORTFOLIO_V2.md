@@ -27,7 +27,7 @@ Catálogo inicial: mortalidade SP 0–74, PNAD Contínua I, cães raça/F5, IOM 
 | E01 | Arquitetura, públicos, navegação e posicionamento; preservar rotas | Concluída. [Arquitetura](docs/portfolio-v2/E01.md) |
 | E02 | Protótipos desktop/mobile, identidade, imagens e componentes; aprovação do autor | [Aprovada pelo autor em 30/11/2026](docs/portfolio-v2/E02.md) |
 | E03 | Home responsiva, sem regressão de links e cadastro | Concluída |
-| E04 | Catálogo de estudos e laboratórios, links GitHub verificados | A iniciar |
+| E04 | Catálogo de estudos e laboratórios, links GitHub verificados | Concluída |
 | E05 | Cinco páginas iniciais, evidência e licenciamento por estudo | A iniciar |
 | E06 | Livros, artigos, sobre e contato; aprovação do conjunto | A iniciar |
 | E07 | SEO: títulos, descrições, canonical, sitemap, OG, dados estruturados adequados, links internos, alt, desempenho | A iniciar |
@@ -49,5 +49,7 @@ Uma etapa por vez; atualizar este registro e evidências; não alterar o reposit
 
 - **E03** — Home implementada conforme gate E02. Chromium/axe a 1440, 390 e 320 px, sem overflow ou violações automáticas no conteúdo principal. Atalho de teclado, âncora e destinos da home conferidos. Iframe Brevo idêntico ao da produção; confirmação por e-mail fica para E09.
 
+- **E04** — Catálogos de projetos e laboratório com quatro estudos e um laboratório. Sete caminhos GitHub conferidos: os cinco READMEs, catálogo de scripts e taxonomia. Nove renderizações sem overflow ou violações automáticas. Sitemap ampliado para 11 rotas.
+
 ## Próxima ação
-Executar E04 e trocar os destinos de catálogo da home pelas rotas internas.
+Executar E05 e vincular as cinco páginas próprias aos catálogos.
