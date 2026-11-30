@@ -33,7 +33,7 @@ Catálogo inicial: mortalidade SP 0–74, PNAD Contínua I, cães raça/F5, IOM 
 | E07 | SEO: títulos, descrições, canonical, sitemap, OG, dados estruturados adequados, links internos, alt, desempenho | [Concluída](docs/portfolio-v2/E07.md) |
 | E08 | Search Console e linha de base; monitoramento compatível com privacidade; registrar limitações | [Protocolo e base técnica registrados](docs/portfolio-v2/E08.md); histórico orgânico pendente |
 | E09 | Testes desktop/mobile, acessibilidade, links, deploy, domínio e autorização explícita do autor antes do merge | [Publicada e verificada](docs/portfolio-v2/E09.md) |
-| E10 | README e procedimento de publicação/manutenção; registro final | A iniciar |
+| E10 | README e procedimento de publicação/manutenção; registro final | [Concluída](README.md) |
 
 ## Regras de execução
 Uma etapa por vez; atualizar este registro e evidências; não alterar o repositório de estudos sem escopo próprio. Manter alterações isoladas na branch portfolio-v2, usar revisão por PR e não publicar antes do gate E09. Gates principais E02, E06 e E09. Evitar migração de framework sem benefício demonstrado. Testar HTML, links, sitemap, navegação teclado, mobile, formulário e visualizações. Medir SEO com impressões, cliques, CTR, consultas e páginas em janelas de 30/60/90 dias após linha de base. Não declarar execução, teste ou aprovação sem evidência.
@@ -63,5 +63,7 @@ Uma etapa por vez; atualizar este registro e evidências; não alterar o reposit
 
 - **Publicação v2.0** — PR #5 integrado à main em 076343a. GitHub Pages confirmou o deploy. Em produção foram validadas 18 rotas, seis recursos e quatro redirects. Detalhes das verificações no registro E09.
 
-## Próxima ação
-Encerrar E10 com o procedimento de manutenção e conservar o acompanhamento conforme E08.
+- **E10** — README de manutenção publicado na branch de trabalho, com fluxo de inclusão de estudos e artigos, validação, GitHub Pages e acompanhamento de métricas.
+
+## Continuidade
+Acompanhar as rodadas de 30/12/2026, 29/01/2027 e 28/02/2027 conforme E08. Quando houver acesso autorizado à Search Console, registrar o histórico disponível e validar o índice. O teste de confirmação Brevo requer uma caixa de teste autorizada. A versão 2.0 está disponível em https://ricardoscotta.com.br/.
