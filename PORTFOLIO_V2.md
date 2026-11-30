@@ -25,7 +25,7 @@ Catálogo inicial: mortalidade SP 0–74, PNAD Contínua I, cães raça/F5, IOM 
 |---|---|---|
 | E00 | Inventário, base versionada, diagnóstico e pendências verificáveis | Encerrada com limitações em 30/11/2026 |
 | E01 | Arquitetura, públicos, navegação e posicionamento; preservar rotas | Concluída. [Arquitetura](docs/portfolio-v2/E01.md) |
-| E02 | Protótipos desktop/mobile, identidade, imagens e componentes; aprovação do autor | A iniciar |
+| E02 | Protótipos desktop/mobile, identidade, imagens e componentes; aprovação do autor | Entrega pronta. [Aguardando aprovação](docs/portfolio-v2/E02.md) |
 | E03 | Home responsiva, sem regressão de links e cadastro | A iniciar |
 | E04 | Catálogo de estudos e laboratórios, links GitHub verificados | A iniciar |
 | E05 | Cinco páginas iniciais, evidência e licenciamento por estudo | A iniciar |
@@ -46,4 +46,4 @@ Uma etapa por vez; atualizar este registro e evidências; não alterar o reposit
 - https://developers.google.com/search/docs/crawling-indexing/sitemaps/build-sitemap
 
 ## Próxima ação
-E02: prototipar a arquitetura E01 e submeter identidade e protótipos ao autor. Tratar acesso à Search Console e métricas de campo na E08, com reteste de produção antes de E09.
+Gate E02: registrar a decisão do autor sobre identidade e protótipos. Com a aprovação, avançar para a E03 na branch portfolio-v2. Tratar acesso à Search Console e métricas de campo na E08, com reteste de produção antes de E09.
